@@ -1,0 +1,72 @@
+# Elina Academy website: build plan
+
+Status: **Phase 0: decisions & inputs.** Nothing gets built until Gideon gives the go-ahead.
+
+Plans & fees sheet: https://claude.ai/artifact/QKUoMRVi7Lo2mZsbxc4LQz
+Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
+
+## Locked decisions (9 Dec 2026)
+- **Brand name:** Elina Academy (elinaacademy.com)
+- **Live languages:** Hausa and Igbo. **Coming soon (waitlist):** Yoruba, French, German, Chinese
+- **Plans:**
+  - Standard: group classes on the fixed timetable
+  - Premium: private 1:1
+  - Prestige: private 1:1 with more sessions, flexible times and monthly reports (draft)
+- **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. No live FX on the site. Every pricing section has a "My plan isn't listed: talk to us" option.
+- **Group timetable (Word doc, WAT):**
+  - Basic: Hausa 1–2pm, Igbo 4–5pm (Mon–Fri)
+  - Intermediate: Hausa 12–1pm, Igbo 2–3pm (Mon–Fri)
+  - Advanced: Hausa 10–11am, Igbo 12–1pm (Saturday)
+  - Open question: Mon–Fri vs "three lessons a week"
+- **Contact / registration form:** first name, last name, phone (WhatsApp), email, language(s), plan, message. It goes to hello@elinaacademy.com through a form relay, because there is no backend.
+- **Contact:** WhatsApp/phone +234 807 826 4153, +234 706 376 8310 (pending confirmation that they are academy lines)
+- **Personal data:** none on the site without the person's consent. CV details are never published.
+- **Repo:** ~/Work/elina-academy. Claude commits and Gideon pushes to git@github.com:edura-labs/elina-academy.git
+
+## Stack
+- Next.js (App Router, static export), TypeScript, Tailwind
+- Motion + Lenis (smooth scroll). SVG/Lottie for motion graphics. All motion respects prefers-reduced-motion
+- Web3Forms or Formspree for the form, with a honeypot and Turnstile against spam
+- Hosting on Vercel or Netlify
+- Budget: LCP < 2.5s on 4G mid-range Android, JS < 200KB gz, WCAG 2.2 AA
+
+## Design direction
+- Minimal structure, with colour and motion as the one loud element. The signature is an animated greeting (Sannu / Ndewo / Hello) that plays real teacher audio.
+- No mascot for v1.
+- Fonts must render ɓ ɗ ƙ ƴ and ị ọ ụ ṅ with tone marks; glyph test before locking.
+
+Draft palette (contrast vs white / vs ink):
+
+| Token | Hex | Use |
+|---|---|---|
+| Ink | #16142B | text (17.96 on white) |
+| Indigo | #3B2FD9 | primary (8.09 on white) |
+| Sunbeam | #FFC53D | Hausa accent, never text on white (11.38 vs ink) |
+| Palm | #12A150, text #0B7A3B | Igbo accent (deep: 5.44 on white) |
+| Coral | #FF6B4A, large text #D9442B | play accent |
+| Sky | #38BDF8 | decorative only |
+| Cloud | #F5F6FB | surfaces |
+
+## Sitemap
+- Home
+- /hausa, /igbo
+- /pricing
+- /about
+- /handbook (requirements, assessment, code of conduct, refund, safeguarding)
+- /contact
+- /privacy
+- 404
+
+## Phases (gated)
+0. Decide & gather (now)
+1. Content + Brand: content strategist ∥ brand designer
+2. Design sign-off: mockups on a Design canvas + motion spec, approved by Gideon
+3. Build: frontend A (pages) ∥ frontend B (widgets, form, SEO)
+4. QA & launch: independent reviewer, then deploy
+
+## Needed from Gideon
+- USD fees (in the sheet) and confirmation of the plan features
+- Head teacher / proprietress: headshot, consent, approved bio
+- 10–20 recorded words per language
+- Real testimonials, or none
+- Social handles, domain/DNS access, and confirmation that the hello@ inbox works

@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+/* Elina Academy brand tokens. Light is the default; dark is set by
+   <html data-theme="dark"> (see the inline script in app/layout.tsx). */
+:root,
+[data-theme="light"] {
+  --bg: #ffffff;
+  --ink: #16142b;
+  --muted: #4a4766;
+  --muted-strong: #3a3755;
+  --cloud: #f5f6fb;
+  --line: #e3e4ee;
+  --card-hausa: #fff4d6;
+  --card-igbo: #e3f5ea;
+  --accent: #3b2fd9; /* links and accent text: 8.1:1 on white */
+  --deep: #16142b; /* plans section */
+  --deep-2: #16142b; /* footer */
+  --field: #8e8ba8; /* input borders: 3:1 on white */
+  --glass: rgba(255, 255, 255, 0.72);
+  --roll: #6b6880; /* resting nav link: 5.4:1 on white */
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0f0e1c;
+  --ink: #f3f2fa;
+  --muted: #b9b6d3;
+  --muted-strong: #d6d3ea;
+  --cloud: #1a1930;
+  --line: #2c2a45;
+  --card-hausa: #2b2414;
+  --card-igbo: #102519;
+  --accent: #a49dff;
+  --deep: #1a1930;
+  --deep-2: #08070f;
+  --field: #6b6890; /* input borders: 3:1 on dark */
+  --glass: rgba(15, 14, 28, 0.72);
+  --roll: #a9a6c4;
+  color-scheme: dark;
+}
+
+@theme inline {
+  /* Fixed brand colours (same in both themes) */
+  --color-indigo: #3b2fd9;
+  --color-sun: #ffc53d;
+  --color-palm: #12a150;
+  --color-palm-deep: #0b7a3b;
+  --color-coral: #ff6b4a;
+  --color-night: #16142b;
+  --color-plan-card: #2a2745;
+  --color-on-deep: #c9c7dd;
+  --color-on-indigo: #dcd9ff;
+
+  /* Theme-aware colours */
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-muted-strong: var(--muted-strong);
+  --color-cloud: var(--cloud);
+  --color-line: var(--line);
+  --color-card-hausa: var(--card-hausa);
+  --color-card-igbo: var(--card-igbo);
+  --color-accent: var(--accent);
+  --color-deep: var(--deep);
+  --color-deep-2: var(--deep-2);
+  --color-field: var(--field);
+
+  --font-display: "Unbounded", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Onest", ui-sans-serif, system-ui, sans-serif;
+
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-roll: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Lenis (smooth scroll) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+/* On dark and indigo bands the accent ring disappears: use sun yellow there */
+.on-dark :focus-visible,
+#plans :focus-visible,
+#contact :focus-visible,
+footer :focus-visible {
+  outline-color: #ffc53d;
+}
+/* ...and night ink on the yellow and white cards and the white form card */
+#plans .on-light :focus-visible {
+  outline-color: #16142b;
+}
+/* The form card uses the page background, where the accent ring works */
+#contact .form-card :focus-visible {
+  outline-color: var(--accent);
+}
+
+/* Glass: only for floating controls (header, contact dock) */
+.glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  backdrop-filter: blur(18px) saturate(170%);
+}
+.glass-dark {
+  background: rgba(22, 20, 43, 0.78);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  backdrop-filter: blur(18px) saturate(170%);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: var(--bg); }
+  .glass-dark { background: #16142b; }
+}
+
+/* Theme switch: Telegram-style circular reveal (View Transitions API) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* Springy hover/press for buttons and button-like links */
+.bouncy {
+  transition: transform 0.35s var(--ease-spring);
+}
+@media (hover: hover) {
+  .bouncy:hover { transform: translateY(-3px) scale(1.04); }
+}
+.bouncy:active { transform: scale(0.94); }
+
+/* Cards lift on hover */
+.lift {
+  transition: transform 0.45s var(--ease-spring), box-shadow 0.3s ease;
+}
+@media (hover: hover) {
+  .lift:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(22, 20, 43, 0.12);
+  }
+}
+
+/* Gentle float (hero bubbles, plan cards) */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes float-small {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.float-slow { animation: float-small 6s ease-in-out infinite; }
+.float-slow:hover { animation-play-state: paused; }
+
+/* Hero bubbles: spring pop-in, then a gentle float (pure CSS, works before JS loads) */
+@keyframes pop {
+  0% { opacity: 0; transform: scale(0.6); }
+  60% { opacity: 1; transform: scale(1.06); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.bubble-pop { animation: pop 0.7s var(--ease-spring) both; }
+.bubble-float { animation: float 6s ease-in-out infinite; }
+
+/* Things that float are tap targets: keep them still on touch screens */
+@media (hover: none) {
+  .float-slow, .bubble-float { animation: none; }
+}
+
+/* Menus: enter animations */
+@keyframes sheet-in { from { opacity: 0; transform: translateY(-12px); } }
+@keyframes menu-in { from { opacity: 0; transform: translateY(16px) scale(0.9); } }
+.anim-sheet-in { animation: sheet-in 0.25s var(--ease-roll) both; }
+.anim-menu-in { animation: menu-in 0.4s var(--ease-spring) both; transform-origin: bottom right; }
+
+/* Letter roll (nav links) */
+.roll { color: var(--roll); transition: color 0.3s ease; }
+.roll:hover, .roll:focus-visible, .roll[aria-current="true"] { color: var(--ink); }
+.roll .ch { display: inline-block; height: 1.3em; line-height: 1.3em; overflow: hidden; vertical-align: top; }
+.roll .ch > span { display: flex; flex-direction: column; transition: transform 0.5s var(--ease-roll); }
+.roll:hover .ch > span, .roll:focus-visible .ch > span, .roll.rolled .ch > span { transform: translateY(-50%); }
+
+/* Everything that moves stops for people who ask for less motion */
+@media (prefers-reduced-motion: reduce) {
+  .bubble-pop, .bubble-float, .float-slow { animation: none !important; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

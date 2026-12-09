@@ -1,6 +1,6 @@
 # Elina Academy website: build plan
 
-Status: **Phase 0: decisions & inputs.** Nothing gets built until Gideon gives the go-ahead.
+Status: **Built (9 Dec 2026).** Site source is in this repo; QA passed (0 axe violations). Next: Web3Forms key, hosting, domain.
 
 Plans & fees sheet: https://claude.ai/artifact/QKUoMRVi7Lo2mZsbxc4LQz
 Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh

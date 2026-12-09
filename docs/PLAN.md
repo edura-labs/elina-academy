@@ -18,12 +18,12 @@ Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
   - Prestige: $144 / $156 / $168 (raised so private tutors can be paid; see the Tutor pay check sheet)
   - The figures live in the Plans & Fees sheet.
 - **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. No live FX on the site. Every pricing section has a "My plan isn't listed: talk to us" option.
-- **Group timetable (draft, WAT):** each level gets one weekday evening + Saturday afternoon. No Sundays; Wed and Fri are free for assignments. Assumes separate Hausa and Igbo teachers.
-  - Hausa: Basic Mon 5–6pm + Sat 2–3pm · Intermediate Tue 5–6pm + Sat 3–4pm · Advanced Thu 5–6pm + Sat 4–5pm
-  - Igbo: Basic Mon 6–7pm + Sat 3–4pm · Intermediate Tue 6–7pm + Sat 4–5pm · Advanced Thu 6–7pm + Sat 5–6pm
+- **Group timetable (WAT):** Mrs Samuel teaches both languages, so no two classes overlap. Each level meets 2 days a week, 1 hr; no Sundays; Friday off. Full version in the Class Timetable doc: https://claude.ai/artifact/QSqxTKmbNh3PVZjf69TzUU
+  - Hausa: Basic Tue 5–6pm + Sat 2–3pm · Intermediate Wed 5–6pm + Sat 4–5pm · Advanced Mon + Thu 5–6pm
+  - Igbo: Basic Tue 6–7pm + Sat 3–4pm · Intermediate Wed 6–7pm + Sat 5–6pm · Advanced Mon + Thu 6–7pm
 - **Contact / registration form:** first name, last name, phone (WhatsApp), email, language(s), plan, message. It goes to hello@elinaacademy.com through a form relay, because there is no backend.
 - **Contact:** publish +234 807 826 4153 and +234 706 376 8310 (Gideon's decision, 9 Dec; they are the proprietress's own lines, so a dedicated WhatsApp Business number is recommended later).
-- **Proprietress & head teacher:** Mrs Uche Samuel (one person). Headshot received. Bio in docs/content/about.md; her written consent and bio approval are pending.
+- **Proprietress & head teacher:** Mrs Uche Samuel (one person). She approved the headshot and bio (9 Dec). Headshot is in assets/images/; the bio is in docs/content/about.md.
 - **Personal data:** none on the site without the person's consent. CV details are never published.
 - **Repo:** ~/Work/elina-academy. Claude commits and Gideon pushes to git@github.com:edura-labs/elina-academy.git
 
@@ -38,7 +38,8 @@ Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
 - Minimal structure, with colour and motion as the one loud element. The signature is an animated greeting (Sannu / Ndewo / Hello) that plays real teacher audio.
 - No mascot for v1.
 - Fonts: Unbounded (display) + Onest (body). Of 41 web fonts tested, only Inter, Montserrat, Noto Sans, Onest and Unbounded render every Hausa/Igbo letter.
-- Logo: round 1 (directions A, B, C) is in brand/round-1/ and on the Design canvas.
+- Logo: direction A (the talking "e") chosen 9 Dec. Final files in brand/final/ (SVG, PNG, favicon.ico, app icons).
+- Audio: Sannu and Ndewo recorded by Mrs Samuel, in assets/audio/ (trimmed, volume-matched MP3).
 
 Draft palette (contrast vs white / vs ink):
 

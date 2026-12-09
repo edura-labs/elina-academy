@@ -4,6 +4,9 @@ Status: **Phase 0: decisions & inputs.** Nothing gets built until Gideon gives t
 
 Plans & fees sheet: https://claude.ai/artifact/QKUoMRVi7Lo2mZsbxc4LQz
 Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
+Design canvas (logo, brand, home page): https://claude.ai/artifact/6UvTdxXfTLg6uEh24JX9UC
+Privacy Policy (approved 9 Dec): https://claude.ai/artifact/CGU6Nh6XK4xvRfoDsG3TqP
+Code of Conduct (approved 9 Dec): https://claude.ai/artifact/1gnprRm89PtHAGCpKBGxXm
 
 ## Locked decisions (9 Dec 2026)
 - **Brand name:** Elina Academy (elinaacademy.com)
@@ -70,9 +73,15 @@ Draft palette (contrast vs white / vs ink):
 3. Build: frontend A (pages) ∥ frontend B (widgets, form, SEO)
 4. QA & launch: independent reviewer, then deploy
 
-## Needed from Gideon
-- USD fees (in the sheet) and confirmation of the plan features
-- Head teacher / proprietress: headshot, consent, approved bio
-- 10–20 recorded words per language
-- Real testimonials, or none
-- Social handles, domain/DNS access, and confirmation that the hello@ inbox works
+## Interaction & motion (approved on the home page design)
+- Glass only on the sticky header and the floating dock; light/dark theme with a Telegram-style circular reveal (View Transitions API, instant fallback)
+- Letter-roll hover on nav links (roll on mobile menu open); springy hover/press on buttons; cards lift; hero bubbles pop in and float; plan cards float (8px, 6s, paused on hover)
+- Scroll reveals once per section (Motion whileInView in the build); no parallax, no scroll-jacking
+- Floating dock: Contact us menu (WhatsApp with a prefilled message, Email, Enrolment form) + back-to-top after ~1 screen
+- Everything respects prefers-reduced-motion
+
+## Still needed before launch
+- Domain/DNS access; confirm the hello@elinaacademy.com inbox exists and is checked
+- Social handles (optional)
+- Make the privacy promises true: two-step verification on academy accounts, delete recordings 3 months after term
+- Optional: more recorded words per language, real testimonials

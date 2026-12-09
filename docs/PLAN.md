@@ -8,7 +8,7 @@ Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
 ## Locked decisions (9 Dec 2026)
 - **Brand name:** Elina Academy (elinaacademy.com)
 - **Live languages:** Hausa and Igbo. **Coming soon (waitlist):** Yoruba, French, German, Chinese
-- **Plans:** every plan meets Mon, Wed, Fri, 1 hr (12 lessons per 4 weeks), all levels. All plans are billed every 4 weeks. A level runs 12 weeks. The certificate is awarded on passing the term exam. Groups are capped at 10.
+- **Plans:** groups (Standard, Premium) meet 2 × 1 hr a week (8 lessons per 4 weeks); Prestige is 3 × 1 hr a week at the learner's own times (12 lessons) and is THE offer for families abroad. All plans are billed every 4 weeks. A level runs 12 weeks. The certificate is awarded on passing the term exam. Groups are capped at 10.
   - Standard: group timetable, no tutor materials (PDFs, slides, recordings), but still takes tests and exams
   - Premium: group timetable + tutor materials
   - Prestige: private 1:1 on the learner's own timetable + resources
@@ -18,13 +18,12 @@ Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
   - Prestige: $144 / $156 / $168 (raised so private tutors can be paid; see the Tutor pay check sheet)
   - The figures live in the Plans & Fees sheet.
 - **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. No live FX on the site. Every pricing section has a "My plan isn't listed: talk to us" option.
-- **Group timetable (WAT):** Mon, Wed, Fri, 1 hr, every level. Tue and Thu are left for assignments, and weekends are free.
-  - Basic: Hausa 1–2pm, Igbo 4–5pm
-  - Intermediate: Hausa 12–1pm, Igbo 2–3pm
-  - Advanced: times to confirm (the Word doc only had Saturday slots: Hausa 10–11am, Igbo 12–1pm)
+- **Group timetable (draft, WAT):** each level gets one weekday evening + Saturday afternoon. No Sundays; Wed and Fri are free for assignments. Assumes separate Hausa and Igbo teachers.
+  - Hausa: Basic Mon 5–6pm + Sat 2–3pm · Intermediate Tue 5–6pm + Sat 3–4pm · Advanced Thu 5–6pm + Sat 4–5pm
+  - Igbo: Basic Mon 6–7pm + Sat 3–4pm · Intermediate Tue 6–7pm + Sat 4–5pm · Advanced Thu 6–7pm + Sat 5–6pm
 - **Contact / registration form:** first name, last name, phone (WhatsApp), email, language(s), plan, message. It goes to hello@elinaacademy.com through a form relay, because there is no backend.
-- **Contact:** the WhatsApp numbers are the proprietress's private lines, so they are NOT published until there is a dedicated academy number or her explicit consent.
-- **Proprietress & head teacher:** Mrs Uche Samuel (one person). Headshot received; written consent and bio approval pending.
+- **Contact:** publish +234 807 826 4153 and +234 706 376 8310 (Gideon's decision, 9 Dec; they are the proprietress's own lines, so a dedicated WhatsApp Business number is recommended later).
+- **Proprietress & head teacher:** Mrs Uche Samuel (one person). Headshot received. Bio in docs/content/about.md; her written consent and bio approval are pending.
 - **Personal data:** none on the site without the person's consent. CV details are never published.
 - **Repo:** ~/Work/elina-academy. Claude commits and Gideon pushes to git@github.com:edura-labs/elina-academy.git
 

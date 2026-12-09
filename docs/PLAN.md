@@ -8,7 +8,7 @@ Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
 ## Locked decisions (9 Dec 2026)
 - **Brand name:** Elina Academy (elinaacademy.com)
 - **Live languages:** Hausa and Igbo. **Coming soon (waitlist):** Yoruba, French, German, Chinese
-- **Plans:** every plan gets 3 × 60-min lessons a week, billed every 4 weeks. A level runs 12 weeks, and everyone gets a certificate.
+- **Plans:** group lessons are Mon–Fri, 1 hr (Advanced: Saturday); Prestige is 3 × 1 hr a week (assumed). All plans are billed every 4 weeks. A level runs 12 weeks, and everyone gets a certificate.
   - Standard: group timetable, no academy resources
   - Premium: group timetable + academy/tutor resources
   - Prestige: private 1:1 on the learner's own timetable + resources
@@ -22,7 +22,7 @@ Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
   - Basic: Hausa 1–2pm, Igbo 4–5pm (Mon–Fri)
   - Intermediate: Hausa 12–1pm, Igbo 2–3pm (Mon–Fri)
   - Advanced: Hausa 10–11am, Igbo 12–1pm (Saturday)
-  - Open question: Mon–Fri vs "three lessons a week"
+  - Confirmed 9 Dec: Mon–Fri, 1 hr. Still open: Advanced meets only on Saturday (4 lessons per cycle against 20 for the other levels)
 - **Contact / registration form:** first name, last name, phone (WhatsApp), email, language(s), plan, message. It goes to hello@elinaacademy.com through a form relay, because there is no backend.
 - **Contact:** WhatsApp/phone +234 807 826 4153, +234 706 376 8310 (pending confirmation that they are academy lines)
 - **Personal data:** none on the site without the person's consent. CV details are never published.

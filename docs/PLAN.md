@@ -8,9 +8,9 @@ Build board: https://claude.ai/artifact/1X8KtgWqTwMnXTTCJe41Rh
 ## Locked decisions (9 Dec 2026)
 - **Brand name:** Elina Academy (elinaacademy.com)
 - **Live languages:** Hausa and Igbo. **Coming soon (waitlist):** Yoruba, French, German, Chinese
-- **Plans:** group lessons are Mon–Fri, 1 hr (Advanced: Saturday); Prestige is 3 × 1 hr a week (assumed). All plans are billed every 4 weeks. A level runs 12 weeks, and everyone gets a certificate.
-  - Standard: group timetable, no academy resources
-  - Premium: group timetable + academy/tutor resources
+- **Plans:** group lessons are Mon–Fri, 1 hr (Advanced: Saturday); Prestige is 3 × 1 hr a week. All plans are billed every 4 weeks. A level runs 12 weeks. The certificate is awarded on passing the term exam. Groups are capped at 10 (recommended) or 15.
+  - Standard: group timetable, no tutor materials (PDFs, slides, recordings), but still takes tests and exams
+  - Premium: group timetable + tutor materials
   - Prestige: private 1:1 on the learner's own timetable + resources
 - **Suggested prices (USD per 4 weeks, per language):**
   - Standard: $20 / $25 / $30 (Basic / Intermediate / Advanced)

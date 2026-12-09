@@ -83,5 +83,5 @@ Draft palette (contrast vs white / vs ink):
 ## Still needed before launch
 - Domain/DNS access; confirm the hello@elinaacademy.com inbox exists and is checked
 - Social handles (optional)
-- Make the privacy promises true: two-step verification on academy accounts, delete recordings 3 months after term
+- Make the privacy promises true: delete recordings 3 months after each term (two-step verification: done, 9 Dec)
 - Optional: more recorded words per language, real testimonials

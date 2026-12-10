@@ -198,6 +198,45 @@ footer :focus-visible {
 .roll .ch > span { display: flex; flex-direction: column; transition: transform 0.5s var(--ease-roll); }
 .roll:hover .ch > span, .roll:focus-visible .ch > span, .roll.rolled .ch > span { transform: translateY(-50%); }
 
+/* Footer wordmark: giant "Elina Academy", one brand colour per letter.
+   Letters spring up in turn as the footer scrolls in (CSS scroll timeline; older
+   browsers just show them), and hop when pointed at. */
+.footer-wordmark {
+  margin: 0 0 clamp(1.75rem, 4vw, 3rem);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 10.9cqi; /* the word is 8.86em wide: this fills the footer's width (an @container) */
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  text-align: center;
+  white-space: nowrap;
+  user-select: none;
+  view-timeline: --wordmark block;
+}
+.footer-wordmark > span { display: inline-block; }
+.footer-wordmark > span:nth-child(5n + 1) { color: #ffc53d; }
+.footer-wordmark > span:nth-child(5n + 2) { color: #ff6b4a; }
+.footer-wordmark > span:nth-child(5n + 3) { color: #38bdf8; }
+.footer-wordmark > span:nth-child(5n + 4) { color: #12a150; }
+.footer-wordmark > span:nth-child(5n + 5) { color: #a49dff; }
+@keyframes wordmark-rise {
+  from { opacity: 0; transform: translateY(60%) rotate(-10deg) scale(0.6); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .footer-wordmark > span {
+      animation: wordmark-rise both var(--ease-spring);
+      animation-timeline: --wordmark;
+      animation-range: entry calc(var(--i, 0) * 3%) entry calc(55% + var(--i, 0) * 3%);
+    }
+  }
+  @media (hover: hover) {
+    .footer-wordmark > span { transition: translate 0.45s var(--ease-spring); }
+    .footer-wordmark > span:hover { translate: 0 -14%; }
+  }
+}
+
 /* Everything that moves stops for people who ask for less motion */
 @media (prefers-reduced-motion: reduce) {
   .bubble-pop, .bubble-float, .float-slow { animation: none !important; }

@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { site } from "@/lib/content";
@@ -12,7 +13,20 @@ export default function Footer() {
   return (
     <footer className="bg-deep-2 text-on-deep">
       {/* Extra bottom padding keeps the footer clear of the floating contact dock. */}
-      <div className="mx-auto max-w-[1200px] px-5 pb-28 pt-14 sm:px-8 md:pb-10">
+      <div className="@container mx-auto max-w-[1200px] px-5 pb-28 pt-14 sm:px-8 md:pb-10">
+        {/* Decorative: the name is already in the © line. Letters bounce in as the footer scrolls into view. */}
+        <p className="footer-wordmark" aria-hidden="true">
+          {Array.from(site.name).map((c, i) =>
+            c === " " ? (
+              <span key={i}>{"\u00a0"}</span>
+            ) : (
+              <span key={i} style={{ "--i": i } as CSSProperties}>
+                {c}
+              </span>
+            ),
+          )}
+        </p>
+
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div className="flex flex-col gap-4">
             <Link href="/" aria-label={`${site.name} home`} className="w-fit rounded-lg">

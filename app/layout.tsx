@@ -39,6 +39,37 @@ export const viewport: Viewport = {
 };
 
 // Sets the theme before first paint: saved choice, else the device setting.
+// Structured data: tells Google the site's name, logo and contact details.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "EducationalOrganization",
+      "@id": `${site.url}/#organization`,
+      name: site.name,
+      url: `${site.url}/`,
+      logo: `${site.url}/brand/icon-512.png`,
+      description: site.description,
+      email: site.email,
+      telephone: `+${site.whatsapp.e164}`,
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "customer service",
+        email: site.email,
+        telephone: `+${site.whatsapp.e164}`,
+        availableLanguage: ["English", "Hausa", "Igbo"],
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      name: site.name,
+      url: `${site.url}/`,
+      publisher: { "@id": `${site.url}/#organization` },
+    },
+  ],
+};
+
 const themeScript = `(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -54,6 +85,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+        />
         <SmoothScroll />
         <Header />
         <main id="main">{children}</main>

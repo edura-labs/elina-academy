@@ -16,8 +16,9 @@ const PAUSE_MS = 400;
 
 type Phase = "typing" | "holding" | "deleting" | "pausing";
 
-// Typewriter h1. Screen readers and crawlers get the first line as stable sr-only text;
-// the animated layer is aria-hidden. An invisible copy of the longest line reserves height.
+// Typewriter headline. The real <h1> holds only the first line (sr-only), so screen readers and
+// search engines see one clean title. The animated layer sits beside it, aria-hidden, and an
+// invisible copy of the longest line reserves its height.
 export default function Typewriter({ lines, className }: Props) {
   const reduce = usePrefersReducedMotion();
   const [index, setIndex] = useState(0);
@@ -64,8 +65,8 @@ export default function Typewriter({ lines, className }: Props) {
   const blink = phase === "holding";
 
   return (
-    <h1 className={className}>
-      <span className="sr-only">{first}</span>
+    <div className={className}>
+      <h1 className="sr-only">{first}</h1>
       <span aria-hidden="true" className="grid">
         {!reduce && <span className="invisible col-start-1 row-start-1">{longest}</span>}
         <span className="col-start-1 row-start-1">
@@ -83,6 +84,6 @@ export default function Typewriter({ lines, className }: Props) {
           )}
         </span>
       </span>
-    </h1>
+    </div>
   );
 }

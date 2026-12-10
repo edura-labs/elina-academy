@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Packaged copy of brand/kit (rebuild with brand/tools/export_kit.py + covers.py)
+brand/*.zip

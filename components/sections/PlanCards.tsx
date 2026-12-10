@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { levels, plans, type LevelName } from "@/lib/content";
+import { fullLevelWeeks, levels, plans, type LevelName } from "@/lib/content";
 import Reveal from "@/components/ui/Reveal";
 
 type PlanId = (typeof plans)[number]["id"];
@@ -63,10 +63,10 @@ export default function PlanCards() {
                   <h3 className="mt-3 font-display text-[28px] font-bold leading-tight">{p.name}</h3>
                   <p className="mt-4">
                     <span className="font-display text-[40px] font-bold leading-none">${price}</span>
-                    <span className="ml-1 font-semibold"> / 4 weeks</span>
+                    <span className="ml-1 font-semibold"> / week</span>
                   </p>
                   <p className="mt-2 text-[15px] opacity-90">
-                    ${price * 3} for the full 12-week {level} level
+                    or ${price * fullLevelWeeks} for all 12 weeks, paid at once
                   </p>
                   <ul className="mt-6 flex-1 space-y-3">
                     {p.points.map((pt) => (

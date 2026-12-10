@@ -72,7 +72,8 @@ export const steps = [
   { title: "Pass and move up", text: "After 12 weeks, sit the term exam. Pass, earn your certificate and start the next level." },
 ];
 
-// Prices: USD per language, billed every 4 weeks. A level is 12 weeks (3 billing cycles).
+// Prices: USD per language, per week. A level is 12 weeks.
+// Paying all 12 weeks at once costs 10 weeks' fees (see fullLevelWeeks): Standard Basic $20/week or $200 upfront.
 export const plans = [
   {
     id: "standard",
@@ -92,10 +93,13 @@ export const plans = [
     id: "prestige",
     name: "Prestige",
     tag: "Private 1:1 · Best for families abroad",
-    prices: { Basic: 144, Intermediate: 156, Advanced: 168 },
+    prices: { Basic: 60, Intermediate: 65, Advanced: 70 },
     points: ["One-to-one with Mrs Samuel", "3 lessons a week at your times", "All materials and recordings", "Limited places"],
   },
 ] as const;
+
+// A one-time payment for the whole 12-week level is charged as this many weeks.
+export const fullLevelWeeks = 10;
 
 // Group timetable, West Africa Time (WAT, UTC+1). One teacher, so nothing overlaps.
 export const timetable = [
@@ -119,7 +123,7 @@ export const faqs = [
   { q: "Can young children join?", a: "Yes. Basic is for complete beginners, children included. A parent's Google account can be used for younger learners." },
   { q: "What do we need?", a: "A phone, tablet or computer with a camera and microphone, internet that can hold a one-hour video call, and a quiet place to learn." },
   { q: "What if we miss a class?", a: "Premium and Prestige learners can watch the recording. Standard learners can message us to arrange a catch-up." },
-  { q: "How do we pay?", a: "Prices are in US dollars. Paying in Nigeria? We invoice the Naira equivalent at the day's rate. Payment details are only ever sent from our official email and phone number." },
+  { q: "How do we pay?", a: "Pay weekly, or pay for all 12 weeks of a level at once and get 2 weeks free. Prices are in US dollars. Paying in Nigeria? We invoice the Naira equivalent at the day's rate. Payment details are only ever sent from our official email and phone number." },
   { q: "Can we get a refund?", a: "Fees can't be refunded once a term has begun. If we cancel a lesson, we reschedule it or refund it." },
   { q: "Do we get a certificate?", a: "Yes. Learners who pass the term exam at the end of a level receive a certificate and move up to the next level." },
 ];

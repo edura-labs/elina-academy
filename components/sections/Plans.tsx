@@ -8,8 +8,8 @@ export default function Plans() {
         <Reveal>
           <h2 className="font-display text-[32px] font-bold leading-[1.1] md:text-[44px]">Plans &amp; prices</h2>
           <p className="mt-4 max-w-[46rem] leading-relaxed text-on-deep">
-            Prices are per language, billed every 4 weeks in US dollars. Paying in Nigeria? We invoice the Naira
-            equivalent at the day&apos;s rate.
+            Prices are per language, per week, in US dollars. Pay for all 12 weeks of a level at once and get 2
+            weeks free. Paying in Nigeria? We invoice the Naira equivalent at the day&apos;s rate.
           </p>
         </Reveal>
 

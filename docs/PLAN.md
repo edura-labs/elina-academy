@@ -11,14 +11,14 @@ Code of Conduct (approved 9 Dec): https://claude.ai/artifact/1gnprRm89PtHAGCpKBG
 ## Locked decisions (9 Dec 2026)
 - **Brand name:** Elina Academy (elinaacademy.com)
 - **Live languages:** Hausa and Igbo. **Coming soon (waitlist):** Yoruba, French, German, Chinese
-- **Plans:** groups (Standard, Premium) meet 2 × 1 hr a week (8 lessons per 4 weeks); Prestige is 3 × 1 hr a week at the learner's own times (12 lessons) and is THE offer for families abroad. All plans are billed every 4 weeks. A level runs 12 weeks. The certificate is awarded on passing the term exam. Groups are capped at 10.
+- **Plans:** groups (Standard, Premium) meet 2 × 1 hr a week (8 lessons per 4 weeks); Prestige is 3 × 1 hr a week at the learner's own times (12 lessons) and is THE offer for families abroad. All plans are charged per week; paying a whole 12-week level at once costs 10 weeks' fees (updated 11 Dec 2026). A level runs 12 weeks. The certificate is awarded on passing the term exam. Groups are capped at 10.
   - Standard: group timetable, no tutor materials (PDFs, slides, recordings), but still takes tests and exams
   - Premium: group timetable + tutor materials
   - Prestige: private 1:1 on the learner's own timetable + resources
-- **Suggested prices (USD per 4 weeks, per language):**
-  - Standard: $20 / $24 / $28 (Basic / Intermediate / Advanced)
-  - Premium: $30 / $34 / $38
-  - Prestige: $144 / $156 / $168 (raised so private tutors can be paid; see the Tutor pay check sheet)
+- **Prices (USD per week, per language; 12 weeks paid at once = 10 × weekly):**
+  - Standard: $20 / $24 / $28 a week (Basic / Intermediate / Advanced); $200 / $240 / $280 upfront
+  - Premium: $30 / $34 / $38 a week; $300 / $340 / $380 upfront
+  - Prestige: $60 / $65 / $70 a week; $600 / $650 / $700 upfront
   - The figures live in the Plans & Fees sheet.
 - **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. No live FX on the site. Every pricing section has a "My plan isn't listed: talk to us" option.
 - **Group timetable (WAT):** Mrs Samuel teaches both languages, so no two classes overlap. Each level meets 2 days a week, 1 hr; no Sundays; Friday off. Full version in the Class Timetable doc: https://claude.ai/artifact/QSqxTKmbNh3PVZjf69TzUU

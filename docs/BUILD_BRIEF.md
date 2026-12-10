@@ -42,13 +42,13 @@ Section ids are used by the nav: `languages`, `how`, `plans`, `timetable`, `abou
 3. **Languages** (#languages): h2 "Two languages today. More on the way." · two cards (`bg-card-hausa`, `bg-card-igbo`, rounded-[32px], `.lift`), each: language name (font-display 34px), text, "Basic · Intermediate · Advanced" · line "Coming soon: Yoruba, French, German and Chinese. Join the waitlist" (link to #contact).
 4. **How it works** (#how): h2 · 4 numbered step cards (number badge: 44px rounded square with a speech-bubble corner `rounded-[14px_14px_14px_4px]`; colours indigo/white text, sun/night text, palm/white text, coral/night text).
 5. **Plans & prices** (#plans), dark band (`bg-deep text-white`):
-   - h2 "Plans & prices" + line "Prices are per language, billed every 4 weeks in US dollars. Paying in Nigeria? We invoice the Naira equivalent at the day's rate."
+   - h2 "Plans & prices" + line "Prices are per language, per week, in US dollars. Pay for all 12 weeks of a level at once and get 2 weeks free. Paying in Nigeria? We invoice the Naira equivalent at the day's rate."
    - A segmented level switch Basic / Intermediate / Advanced (buttons with `aria-pressed`, pill on `bg-plan-card`).
    - Three cards, each with `.float-slow` on a wrapper (stagger `animation-delay` 0s, -2s, -4s) and `.lift` on the card:
      - Standard: `bg-plan-card`, white text.
      - Premium: `bg-sun text-night`.
      - Prestige: white bg, night text.
-     - Each card shows: tag (uppercase small) · name · price `$X / 4 weeks` · "$3X for the full 12-week {Level} level" · points list · CTA "Choose {Name}", which links to `/?plan=<id>#contact` and pre-selects the plan in the contact form.
+     - Each card shows: tag (uppercase small) · name · price `$X / week` · "or $10X for all 12 weeks, paid at once" · points list · CTA "Choose {Name}", which links to `/?plan=<id>#contact` and pre-selects the plan in the contact form.
    - Under the cards: "Don't see a plan that fits? Tell us what you need" (link to #contact, `text-sun`).
 6. **Timetable** (#timetable): h2 "Group timetable" · line "Each level meets twice a week for one hour. Times are West Africa Time (WAT); Basic and Intermediate have a Saturday class for learners abroad." · table Level/Hausa/Igbo from `timetable` (rounded box, horizontal scroll on mobile) · line "In the US or a far time zone? Prestige lets you choose your own lesson times."
 7. **Teacher** (#about): rounded `bg-cloud` panel. Photo (`teacher.photo`, 4:5, rounded 32/32/32/8, object-position center 25%) and text: eyebrow "MEET YOUR TEACHER" (`text-accent`) · h2 name · role · two bio paragraphs.

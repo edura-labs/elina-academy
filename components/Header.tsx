@@ -140,7 +140,8 @@ export default function Header() {
         </nav>
 
         <div className="ml-auto flex items-center gap-2 min-[900px]:ml-2">
-          <ThemeToggle />
+          {/* Below 400px the switch moves into the menu, so the header never overflows. */}
+          <ThemeToggle className="hidden min-[400px]:inline-flex" />
           <Link
             href="/#contact"
             className="bouncy hidden min-h-11 items-center rounded-full bg-indigo px-5 text-[15px] font-semibold text-white sm:inline-flex"
@@ -197,6 +198,10 @@ export default function Header() {
                   </li>
                 ))}
               </ul>
+              <div className="mt-5 flex items-center justify-between gap-4">
+                <p className="m-0 font-medium">Theme</p>
+                <ThemeToggle />
+              </div>
               <Link
                 href="/#contact"
                 onClick={() => close()}

@@ -38,7 +38,6 @@ export const viewport: Viewport = {
   ],
 };
 
-// Sets the theme before first paint: saved choice, else the device setting.
 // Structured data: tells Google the site's name, logo and contact details.
 const jsonLd = {
   "@context": "https://schema.org",
@@ -70,7 +69,9 @@ const jsonLd = {
   ],
 };
 
-const themeScript = `(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})()`;
+// Sets the theme before first paint: a saved light/dark choice, else the device setting.
+// With no saved choice ("system"), it also follows the device live if that setting changes.
+const themeScript = `(function(){var d=document.documentElement,m=window.matchMedia("(prefers-color-scheme: dark)");function p(){try{return localStorage.getItem("theme")}catch(e){return null}}function a(){var t=p();if(t!=="light"&&t!=="dark"){t=m.matches?"dark":"light"}d.setAttribute("data-theme",t)}a();try{m.addEventListener("change",a)}catch(e){}})()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

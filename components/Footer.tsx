@@ -12,15 +12,15 @@ export default function Footer() {
   return (
     <footer className="bg-deep-2 text-on-deep">
       {/* Extra bottom padding keeps the footer clear of the floating contact dock. */}
-      <div className="mx-auto flex max-w-[1200px] flex-col gap-8 px-5 pb-28 pt-14 sm:px-8 md:flex-row md:items-end md:justify-between md:pb-14">
-        <div className="flex flex-col gap-4">
-          <Link href="/" aria-label={`${site.name} home`} className="w-fit rounded-lg">
-            <Image src="/brand/elina-logo-dark.svg" alt="" width={319} height={112} className="h-11 w-auto" />
-          </Link>
-          <p className="text-sm">© 2026 {site.name}</p>
-        </div>
+      <div className="mx-auto max-w-[1200px] px-5 pb-28 pt-14 sm:px-8 md:pb-10">
+        <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
+          <div className="flex flex-col gap-4">
+            <Link href="/" aria-label={`${site.name} home`} className="w-fit rounded-lg">
+              <Image src="/brand/elina-logo-dark.svg" alt="" width={319} height={112} className="h-11 w-auto" />
+            </Link>
+            <p className="text-sm">© 2026 {site.name}</p>
+          </div>
 
-        <div className="flex flex-col gap-3 md:items-end">
           <nav aria-label="Footer">
             <ul className="flex flex-wrap gap-x-6 gap-y-1">
               {links.map((l) => (
@@ -35,18 +35,19 @@ export default function Footer() {
               ))}
             </ul>
           </nav>
-          <p className="text-sm">
-            Built by{" "}
-            <a
-              href="https://eduralabs.com/"
-              target="_blank"
-              rel="noopener"
-              className="font-semibold text-on-deep underline-offset-4 hover:underline"
-            >
-              Eduralabs
-            </a>
-          </p>
         </div>
+
+        <p className="mt-10 border-t border-white/10 pt-6 text-center text-sm">
+          Built by{" "}
+          <a
+            href="https://eduralabs.com/"
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-on-deep underline-offset-4 hover:underline"
+          >
+            Eduralabs
+          </a>
+        </p>
       </div>
     </footer>
   );

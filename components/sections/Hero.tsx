@@ -12,12 +12,13 @@ type BubbleProps = {
 
 // Pops in with a spring (staggered), then floats gently. Pure CSS, so the bubbles show even
 // before JavaScript loads; globals.css turns the motion off for reduced motion and on touch screens.
+// --intro-shift delays them until the first-visit intro has cleared (0s otherwise).
 function Bubble({ children, className, order, floatSeconds }: BubbleProps) {
   return (
-    <div className={`bubble-pop ${className}`} style={{ animationDelay: `${0.2 + order * 0.15}s` }}>
+    <div className={`bubble-pop ${className}`} style={{ animationDelay: `calc(var(--intro-shift, 0s) + ${0.2 + order * 0.15}s)` }}>
       <div
         className="bubble-float"
-        style={{ animationDuration: `${floatSeconds}s`, animationDelay: `${0.9 + order * 0.15}s` }}
+        style={{ animationDuration: `${floatSeconds}s`, animationDelay: `calc(var(--intro-shift, 0s) + ${0.9 + order * 0.15}s)` }}
       >
         {children}
       </div>

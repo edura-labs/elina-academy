@@ -73,13 +73,36 @@ const jsonLd = {
 // With no saved choice ("system"), it also follows the device live if that setting changes.
 const themeScript = `(function(){var d=document.documentElement,m=window.matchMedia("(prefers-color-scheme: dark)");function p(){try{return localStorage.getItem("theme")}catch(e){return null}}function a(){var t=p();if(t!=="light"&&t!=="dark"){t=m.matches?"dark":"light"}d.setAttribute("data-theme",t)}a();try{m.addEventListener("change",a)}catch(e){}})()`;
 
+// First visit only: show the 2-second intro. Decided before first paint so the page never flashes.
+// Skipped for reduced motion, automated browsers, and when storage is blocked (it would replay every visit).
+// A tap or key press ends it early.
+const introScript = `(function(){try{var d=document.documentElement;if(localStorage.getItem("intro-seen")||navigator.webdriver||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;localStorage.setItem("intro-seen","1");d.classList.add("intro");var end=function(){d.classList.add("intro-done")};setTimeout(end,2000);window.addEventListener("pointerdown",end,{once:true});window.addEventListener("keydown",end,{once:true})}catch(e){}})()`;
+
+// The 3D mark is the logo stacked in depth (CSS only, no 3D library), so it has real thickness.
+// Back to front, so the front face is painted last whatever the browser does with depth.
+const introLayers = Array.from({ length: 12 }, (_, i) => 11 - i);
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" data-theme="light" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: introScript }} />
       </head>
       <body className="min-h-dvh bg-bg text-ink font-sans">
+        <div className="intro-overlay" aria-hidden="true">
+          <span className="intro-bubble" />
+          <span className="intro-bubble" />
+          <span className="intro-bubble" />
+          <span className="intro-bubble" />
+          <div className="intro-fade">
+            <div className="intro-mark">
+              {introLayers.map((i) => (
+                <span key={i} style={{ "--z": i } as React.CSSProperties} />
+              ))}
+            </div>
+          </div>
+        </div>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-indigo focus:px-5 focus:py-3 focus:text-white"

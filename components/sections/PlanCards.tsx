@@ -67,16 +67,12 @@ function useNgnRate(): Fx {
   return fx;
 }
 
-// Weekly Naira price, rounded to the nearest ₦100; upfront = that × fullLevelWeeks, so the two always agree.
-const ngnWeekly = (usd: number, rate: number) => Math.round((usd * rate) / 100) * 100;
-const ngn = (n: number) => `₦${n.toLocaleString("en-NG")}`;
-
 const feedDate = (iso: string) => {
   const d = new Date(`${iso}T12:00:00Z`);
   return Number.isNaN(d.getTime()) ? "" : d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
 };
 
-// Level switch + the three plan cards (prices change with the level), with Naira estimates.
+// Level switch + today's USD→NGN rate + the three plan cards (prices change with the level).
 export default function PlanCards() {
   const [level, setLevel] = useState<LevelName>("Basic");
   const fx = useNgnRate();
@@ -136,20 +132,8 @@ export default function PlanCards() {
                     <span className="font-display text-[40px] font-bold leading-none">${price}</span>
                     <span className="ml-1 font-semibold"> / week</span>
                   </p>
-                  {/* Naira estimate at today's rate; space held while it loads */}
-                  <p className={`mt-2 font-display text-[15px] font-semibold opacity-90 ${fx === "failed" ? "hidden" : "min-h-6"}`}>
-                    {live ? `≈ ${ngn(ngnWeekly(price, live.rate))} / week` : ""}
-                  </p>
-                  <p className="mt-1 text-[15px] opacity-90">
+                  <p className="mt-2 text-[15px] opacity-90">
                     or ${price * fullLevelWeeks} for all 12 weeks, paid at once
-                    {live ? (
-                      <>
-                        {" "}
-                        <span className="whitespace-nowrap font-display text-[14px]">
-                          (≈ {ngn(ngnWeekly(price, live.rate) * fullLevelWeeks)})
-                        </span>
-                      </>
-                    ) : null}
                   </p>
                   <ul className="mt-6 flex-1 space-y-3">
                     {p.points.map((pt) => (

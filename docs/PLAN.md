@@ -16,11 +16,12 @@ Code of Conduct (approved 9 Dec): https://claude.ai/artifact/1gnprRm89PtHAGCpKBG
   - Premium: group timetable + tutor materials
   - Prestige: private 1:1 on the learner's own timetable + resources
 - **Prices (USD per week, per language; 12 weeks paid at once = 10 × weekly):**
-  - Standard: $20 / $24 / $28 a week (Basic / Intermediate / Advanced); $200 / $240 / $280 upfront
-  - Premium: $30 / $34 / $38 a week; $300 / $340 / $380 upfront
-  - Prestige: $60 / $65 / $70 a week; $600 / $650 / $700 upfront
+  - Standard: $17 / $20 / $23 a week (Basic / Intermediate / Advanced); $170 / $200 / $230 upfront
+  - Premium: $25 / $29 / $32 a week; $250 / $290 / $320 upfront
+  - Prestige: $50 / $55 / $60 a week; $500 / $550 / $600 upfront
+  - Lowered about 15% on 11 Dec 2026 (from $20/$30/$60 Basic)
   - The figures live in the Plans & Fees sheet.
-- **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. The plan cards show Naira estimates at today's rate (free daily USD→NGN feed, added 11 Dec 2026); invoices use the rate on the day of payment. Every pricing section has a "My plan isn't listed: talk to us" option.
+- **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. The plans section shows today's USD→NGN rate only, not Naira prices (free daily feed, added 11 Dec 2026); invoices use the rate on the day of payment. Every pricing section has a "My plan isn't listed: talk to us" option.
 - **Group timetable (WAT):** Mrs Samuel teaches both languages, so no two classes overlap. Each level meets 2 days a week, 1 hr; no Sundays; Friday off. Full version in the Class Timetable doc: https://claude.ai/artifact/QSqxTKmbNh3PVZjf69TzUU
   - Hausa: Basic Tue 5–6pm + Sat 2–3pm · Intermediate Wed 5–6pm + Sat 4–5pm · Advanced Mon + Thu 5–6pm
   - Igbo: Basic Tue 6–7pm + Sat 3–4pm · Intermediate Wed 6–7pm + Sat 5–6pm · Advanced Mon + Thu 6–7pm

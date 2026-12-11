@@ -9,8 +9,8 @@ export default function Plans() {
           <h2 className="font-display text-[32px] font-bold leading-[1.1] md:text-[44px]">Plans &amp; prices</h2>
           <p className="mt-4 max-w-[46rem] leading-relaxed text-on-deep">
             Prices are per language, per week, in US dollars. Pay for all 12 weeks of a level at once and get 2
-            weeks free. Naira amounts are estimates at today&apos;s rate; if you pay in Naira, your invoice uses the
-            rate on the day you pay.
+            weeks free. Paying in Naira? Today&apos;s rate is shown below; your invoice uses the rate on the day
+            you pay.
           </p>
         </Reveal>
 

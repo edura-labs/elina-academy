@@ -69,7 +69,7 @@ A written progress report goes to each learner, or to the parent of a learner un
 ## Fees and payment
 
 - Prices are per language, in US dollars, and charged per week. Learners paying in Nigeria are invoiced the Naira equivalent at the day's rate.
-- Pay weekly, or pay for all 12 weeks of a level at once for the price of 10 weeks. For example, Standard Basic is $20 a week, or $200 for the full 12 weeks paid at once.
+- Pay weekly, or pay for all 12 weeks of a level at once for the price of 10 weeks. For example, Standard Basic is $17 a week, or $170 for the full 12 weeks paid at once.
 - A place in class is confirmed once payment is received.
 - Payment details and receipts are sent only from our official email address and phone number.
 

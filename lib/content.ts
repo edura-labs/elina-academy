@@ -73,27 +73,27 @@ export const steps = [
 ];
 
 // Prices: USD per language, per week. A level is 12 weeks.
-// Paying all 12 weeks at once costs 10 weeks' fees (see fullLevelWeeks): Standard Basic $20/week or $200 upfront.
+// Paying all 12 weeks at once costs 10 weeks' fees (see fullLevelWeeks): Standard Basic $17/week or $170 upfront.
 export const plans = [
   {
     id: "standard",
     name: "Standard",
     tag: "Group",
-    prices: { Basic: 20, Intermediate: 24, Advanced: 28 },
+    prices: { Basic: 17, Intermediate: 20, Advanced: 23 },
     points: ["Group of up to 10", "2 live lessons a week", "Class tests and term exam", "Certificate when you pass"],
   },
   {
     id: "premium",
     name: "Premium",
     tag: "Group + materials",
-    prices: { Basic: 30, Intermediate: 34, Advanced: 38 },
+    prices: { Basic: 25, Intermediate: 29, Advanced: 32 },
     points: ["Everything in Standard", "Lesson recordings to catch up", "Slides, worksheets and videos", "Past exam questions"],
   },
   {
     id: "prestige",
     name: "Prestige",
     tag: "Private 1:1 · Best for families abroad",
-    prices: { Basic: 60, Intermediate: 65, Advanced: 70 },
+    prices: { Basic: 50, Intermediate: 55, Advanced: 60 },
     points: ["One-to-one with Mrs Samuel", "3 lessons a week at your times", "All materials and recordings", "Limited places"],
   },
 ] as const;
@@ -101,7 +101,7 @@ export const plans = [
 // A one-time payment for the whole 12-week level is charged as this many weeks.
 export const fullLevelWeeks = 10;
 
-// Naira estimates on the plan cards: today's USD→NGN rate from a free, daily-updated feed
+// Today's USD→NGN rate, shown beside the plan cards (no Naira prices): from a free, daily-updated feed
 // (jsDelivr, with its mirror as a fallback). Invoices still use the day's rate at payment.
 export const fxFeeds = [
   "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",

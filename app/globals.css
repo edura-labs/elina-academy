@@ -159,7 +159,7 @@ footer :focus-visible {
   }
 }
 
-/* Gentle float (hero bubbles, plan cards) */
+/* Gentle float (hero bubbles and every card: plans, languages, steps, the form) */
 @keyframes float {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-12px); }
@@ -170,6 +170,8 @@ footer :focus-visible {
 }
 .float-slow { animation: float-small 6s ease-in-out infinite; }
 .float-slow:hover { animation-play-state: paused; }
+/* Hold still while someone is typing or tabbing inside a card (the enrolment form) */
+.float-slow:focus-within { animation-play-state: paused; }
 
 /* Hero bubbles: spring pop-in, then a gentle float (pure CSS, works before JS loads) */
 @keyframes pop {

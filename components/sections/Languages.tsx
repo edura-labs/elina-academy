@@ -20,13 +20,15 @@ export default function Languages() {
 
         <div className="mt-10 grid gap-5 md:grid-cols-2">
           {languages.map((l, i) => (
-            <Reveal key={l.name} delay={i * 0.1}>
-              <article className={`lift h-full rounded-[32px] p-8 md:p-10 ${cardBg[l.tone]}`}>
-                <h3 className="font-display text-[34px] font-bold leading-tight text-ink">{l.name}</h3>
-                <p className="mt-4 leading-relaxed text-muted-strong">{l.text}</p>
-                <p className="mt-6 text-sm font-semibold text-ink">{levels.map((lv) => lv.name).join(" · ")}</p>
-              </article>
-            </Reveal>
+            <div key={l.name} className="float-slow" style={{ animationDelay: `${i * -3}s` }}>
+              <Reveal delay={i * 0.1} className="h-full">
+                <article className={`lift h-full rounded-[32px] p-8 md:p-10 ${cardBg[l.tone]}`}>
+                  <h3 className="font-display text-[34px] font-bold leading-tight text-ink">{l.name}</h3>
+                  <p className="mt-4 leading-relaxed text-muted-strong">{l.text}</p>
+                  <p className="mt-6 text-sm font-semibold text-ink">{levels.map((lv) => lv.name).join(" · ")}</p>
+                </article>
+              </Reveal>
+            </div>
           ))}
         </div>
 

@@ -80,14 +80,17 @@ export default function Contact() {
           </ul>
         </Reveal>
 
-        <Reveal delay={0.1}>
-          <div className="form-card rounded-[32px] bg-bg p-6 text-ink sm:p-8 md:p-10">
-            {/* Suspense in case the form reads ?plan= with useSearchParams (needed for static export) */}
-            <Suspense fallback={null}>
-              <ContactForm />
-            </Suspense>
-          </div>
-        </Reveal>
+        {/* Floats like the other cards; holds still while someone is typing in it */}
+        <div className="float-slow" style={{ animationDelay: "-1s" }}>
+          <Reveal delay={0.1}>
+            <div className="form-card rounded-[32px] bg-bg p-6 text-ink sm:p-8 md:p-10">
+              {/* Suspense in case the form reads ?plan= with useSearchParams (needed for static export) */}
+              <Suspense fallback={null}>
+                <ContactForm />
+              </Suspense>
+            </div>
+          </Reveal>
+        </div>
       </div>
     </section>
   );

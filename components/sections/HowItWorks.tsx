@@ -18,7 +18,7 @@ export default function HowItWorks() {
 
         <ol className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
-            <li key={s.title}>
+            <li key={s.title} className="float-slow" style={{ animationDelay: `${i * -1.5}s` }}>
               <Reveal delay={i * 0.08} className="h-full">
                 <div className="lift h-full rounded-[28px] border border-line bg-bg p-7">
                   <span

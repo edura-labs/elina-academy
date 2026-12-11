@@ -20,7 +20,7 @@ Code of Conduct (approved 9 Dec): https://claude.ai/artifact/1gnprRm89PtHAGCpKBG
   - Premium: $30 / $34 / $38 a week; $300 / $340 / $380 upfront
   - Prestige: $60 / $65 / $70 a week; $600 / $650 / $700 upfront
   - The figures live in the Plans & Fees sheet.
-- **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. No live FX on the site. Every pricing section has a "My plan isn't listed: talk to us" option.
+- **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. The plan cards show Naira estimates at today's rate (free daily USD→NGN feed, added 11 Dec 2026); invoices use the rate on the day of payment. Every pricing section has a "My plan isn't listed: talk to us" option.
 - **Group timetable (WAT):** Mrs Samuel teaches both languages, so no two classes overlap. Each level meets 2 days a week, 1 hr; no Sundays; Friday off. Full version in the Class Timetable doc: https://claude.ai/artifact/QSqxTKmbNh3PVZjf69TzUU
   - Hausa: Basic Tue 5–6pm + Sat 2–3pm · Intermediate Wed 5–6pm + Sat 4–5pm · Advanced Mon + Thu 5–6pm
   - Igbo: Basic Tue 6–7pm + Sat 3–4pm · Intermediate Wed 6–7pm + Sat 5–6pm · Advanced Mon + Thu 6–7pm

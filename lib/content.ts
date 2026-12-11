@@ -101,6 +101,13 @@ export const plans = [
 // A one-time payment for the whole 12-week level is charged as this many weeks.
 export const fullLevelWeeks = 10;
 
+// Naira estimates on the plan cards: today's USD→NGN rate from a free, daily-updated feed
+// (jsDelivr, with its mirror as a fallback). Invoices still use the day's rate at payment.
+export const fxFeeds = [
+  "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json",
+  "https://latest.currency-api.pages.dev/v1/currencies/usd.json",
+];
+
 // Group timetable, West Africa Time (WAT, UTC+1). One teacher, so nothing overlaps.
 export const timetable = [
   { level: "Basic", hausa: "Tue 5–6pm · Sat 2–3pm", igbo: "Tue 6–7pm · Sat 3–4pm" },

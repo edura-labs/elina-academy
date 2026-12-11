@@ -58,6 +58,7 @@ We share information only with the services we need to run the academy. They pro
 | Our email provider | Enquiries, receipts and progress reports | Email addresses and message content |
 | Our website form service | Delivers contact form messages to our inbox | What you type into the form |
 | Our website host | Runs the website | Standard technical data such as IP address, kept briefly for security |
+| A currency rate feed (served by jsDelivr, or Cloudflare as a backup) | Shows today's dollar-to-naira rate beside our prices | Standard technical data such as IP address when your browser loads the rate; nothing you type |
 
 We may also share information when the law requires it, or to protect a child's safety. We do not share it with anyone else.
 

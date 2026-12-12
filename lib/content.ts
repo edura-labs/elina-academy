@@ -72,21 +72,21 @@ export const steps = [
   { title: "Pass and move up", text: "After 12 weeks, sit the term exam. Pass, earn your certificate and start the next level." },
 ];
 
-// Prices: USD per language, per week. A level is 12 weeks.
+// Prices: USD per language, per week; each level is $5 a week more than the one below. A level is 12 weeks.
 // Paying all 12 weeks at once costs 10 weeks' fees (see fullLevelWeeks): Standard Basic $17/week or $170 upfront.
 export const plans = [
   {
     id: "standard",
     name: "Standard",
     tag: "Group",
-    prices: { Basic: 17, Intermediate: 20, Advanced: 23 },
+    prices: { Basic: 17, Intermediate: 22, Advanced: 27 },
     points: ["Group of up to 10", "2 live lessons a week", "Class tests and term exam", "Certificate when you pass"],
   },
   {
     id: "premium",
     name: "Premium",
     tag: "Group + materials",
-    prices: { Basic: 25, Intermediate: 29, Advanced: 32 },
+    prices: { Basic: 25, Intermediate: 30, Advanced: 35 },
     points: ["Everything in Standard", "Lesson recordings to catch up", "Slides, worksheets and videos", "Past exam questions"],
   },
   {

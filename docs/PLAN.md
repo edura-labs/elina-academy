@@ -15,11 +15,11 @@ Code of Conduct (approved 9 Dec): https://claude.ai/artifact/1gnprRm89PtHAGCpKBG
   - Standard: group timetable, no tutor materials (PDFs, slides, recordings), but still takes tests and exams
   - Premium: group timetable + tutor materials
   - Prestige: private 1:1 on the learner's own timetable + resources
-- **Prices (USD per week, per language; 12 weeks paid at once = 10 × weekly):**
-  - Standard: $17 / $20 / $23 a week (Basic / Intermediate / Advanced); $170 / $200 / $230 upfront
-  - Premium: $25 / $29 / $32 a week; $250 / $290 / $320 upfront
+- **Prices (USD per week, per language; each level +$5 a week; 12 weeks paid at once = 10 × weekly):**
+  - Standard: $17 / $22 / $27 a week (Basic / Intermediate / Advanced); $170 / $220 / $270 upfront
+  - Premium: $25 / $30 / $35 a week; $250 / $300 / $350 upfront
   - Prestige: $50 / $55 / $60 a week; $500 / $550 / $600 upfront
-  - Lowered about 15% on 11 Dec 2026 (from $20/$30/$60 Basic)
+  - Lowered about 15% on 11 Dec 2026 (from $20/$30/$60 Basic); level steps set to $5 on 12 Dec 2026
   - The figures live in the Plans & Fees sheet.
 - **Pricing:** USD, with the Naira equivalent at the day's market rate confirmed on the invoice. The plans section shows today's USD→NGN rate only, not Naira prices (free daily feed, added 11 Dec 2026); invoices use the rate on the day of payment. Every pricing section has a "My plan isn't listed: talk to us" option.
 - **Group timetable (WAT):** Mrs Samuel teaches both languages, so no two classes overlap. Each level meets 2 days a week, 1 hr; no Sundays; Friday off. Full version in the Class Timetable doc: https://claude.ai/artifact/QSqxTKmbNh3PVZjf69TzUU
